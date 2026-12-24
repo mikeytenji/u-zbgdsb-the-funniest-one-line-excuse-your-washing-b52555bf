@@ -1,7 +1,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { isAbsolute, join } from "node:path";
 
-const line = "After 41 spin cycles of your jeans button hammering my drum like a tiny blacksmith, I kept your left gray sock as ear protection.";
+const line = "Your striped sock crawled out of a wet hoodie sleeve begging not to face the dryer again, so I granted it asylum in my drain pump.";
 
 if (line.length < 1 || line.length > 160 || line.trim().length === 0) {
   throw new Error("line length out of range 1-160");
